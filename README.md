@@ -3,8 +3,8 @@
 ###
 
 <div align="center">
-  <img src="./profile/stats.svg" height="150" alt="stats graph" />
-  <img src="./profile/top-langs.svg" height="150" alt="languages graph" />
+  <img src="https://raw.githubusercontent.com/Widmark-Kaue/Widmark-Kaue/cards/stats.svg" height="150" alt="stats graph" />
+  <img src="https://raw.githubusercontent.com/Widmark-Kaue/Widmark-Kaue/cards/top-langs.svg" height="150" alt="languages graph" />
 </div>
 
 ###
