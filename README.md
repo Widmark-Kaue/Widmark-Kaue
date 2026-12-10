@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! My name is Widmark and I'm a Aerospace Engineering ✈️🚀</h2>
+<h2 align="left">Hi 👋! My name is Widmark and I'm an Aerospace Engineer ✈️🚀</h2>
 
 ###
 
